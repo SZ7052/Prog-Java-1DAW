@@ -1,4 +1,4 @@
-package hola;
+package ut1;
 
 public class Hola_Mundo {
 
